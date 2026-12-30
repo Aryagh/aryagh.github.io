@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arya Gholam Pour | Physics, Virginia Tech</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Lora:ital@0;1&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a class="nav-name" href="#about">Arya Gholam Pour</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#cv">CV</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero / About -->
+  <section id="about">
+    <div class="container about-grid">
+      <div class="about-photo">
+        <img src="photo.jpg" alt="Arya Gholam Pour" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'" />
+        <div class="photo-placeholder">AG</div>
+      </div>
+      <div class="about-text">
+        <h1>Arya Gholam Pour</h1>
+        <p class="subtitle">PhD Candidate · Department of Physics · Virginia Tech</p>
+        <p class="tagline">I use sound waves on a chip to build topological matter you can program.</p>
+        <p class="bio">
+          I am a PhD candidate in physics at Virginia Tech, advised by
+          <a href="https://shaogroup.ece.vt.edu" target="_blank" rel="noopener">Dr. Linbo Shao</a>.
+          I work on both theory and experiment, using electrically modulated acoustic-wave devices
+          on a chip to study topological, nonreciprocal, and non-Hermitian physics. Most recently,
+          we programmed Chern numbers of &plusmn;1 and &plusmn;2 in a single device and mapped its
+          Berry curvature directly.
+        </p>
+        <p class="availability">
+          I am looking for postdoc positions starting May 2027, and I am open to new topics.
+        </p>
+        <div class="buttons">
+          <a class="btn btn-main" href="cv.pdf" download="Arya_Gholam_Pour_CV.pdf">Download CV</a>
+          <a class="btn" href="mailto:aryag@vt.edu">Email me</a>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:aryag@vt.edu">aryag@vt.edu</a>
+          <span class="sep">·</span>
+          <a href="https://github.com/Aryagh" target="_blank" rel="noopener">GitHub</a>
+          <span class="sep">·</span>
+          <a href="https://www.linkedin.com/in/arya-gholampour-9b63ba158/" target="_blank" rel="noopener">LinkedIn</a>
+          <span class="sep">·</span>
+          <a href="https://scholar.google.com/citations?user=Q9ZdEf8AAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Research -->
+  <section id="research">
+    <div class="container">
+      <h2>Research</h2>
+      <div class="research-grid">
+        <div class="research-card">
+          <h3>Topological Physics in Synthetic Dimensions</h3>
+          <p>
+            Programming Chern insulators in the Floquet synthetic dimensions of an electrically modulated
+            surface-acoustic-wave resonator. One device reaches Chern numbers of &plusmn;1 and &plusmn;2,
+            and its Berry curvature can be mapped directly.
+          </p>
+          <figure class="research-fig">
+            <div class="fig-scroll"><img src="berry-theory.png" alt="Simulated Berry curvature maps for Chern numbers -1, 0, +1 in the QWZ model and -2, 0, +2 in the double Weyl model." /></div>
+            <figcaption>Simulated Berry curvature. The Qi-Wu-Zhang (QWZ) model gives Chern numbers C = &plusmn;1. The double Weyl (DW) model gives C = &plusmn;2.</figcaption>
+          </figure>
+        </div>
+        <div class="research-card">
+          <h3>Exceptional Point Sensors</h3>
+          <p>
+            Designing high-sensitivity sensors based on non-Hermitian Hamiltonians near Exceptional Points,
+            where the eigenvalue response scales as the <em>n</em>th root of a perturbation rather than
+            linearly, enabling sensitivity beyond the conventional noise floor.
+          </p>
+        </div>
+        <div class="research-card">
+          <h3>Lithium Niobate Nanophotonics</h3>
+          <p>
+            Developing on-chip cavity electro-acoustic devices using high-Q phononic crystal resonators
+            on lithium niobate for quantum signal processing and microwave-to-optical transduction.
+          </p>
+        </div>
+        <div class="research-card">
+          <h3>Nonreciprocal Transport</h3>
+          <p>
+            Investigating sequential time-gated coupling to achieve magnet-free nonreciprocal frequency
+            transport, enabling isolation and circulation on integrated photonic platforms without
+            permanent magnets.
+          </p>
+          <figure class="research-fig fig-small">
+            <img src="nonreciprocal.png" alt="Three energy levels coupled in two steps, and the two electrical signals that switch each step on in turn." />
+            <figcaption>The two steps are switched on one after the other. That order favors conversion one way and weakens it the other way. From <a href="https://doi.org/10.1103/bzxj-94fh" target="_blank" rel="noopener"><em>Phys. Rev. A</em> <strong>114</strong>, 033501 (2026)</a>.</figcaption>
+          </figure>
+        </div>
+        <div class="research-card">
+          <h3>Quantum Transport in Thin Films</h3>
+          <p>
+            Earlier work on quench-condensed bismuth films, studying how substrate choice and film
+            thickness affect morphology and magnetotransport, including the role of Rashba spin-orbit
+            coupling and surface carriers.
+          </p>
+          <figure class="research-fig fig-small">
+            <img src="bismuth.png" alt="Magnetoresistance against magnetic field for bismuth films on three substrates, at 296 K and 4.1 K." />
+            <figcaption>Magnetoresistance of bismuth films grown at room temperature (RT) and quench-condensed (QC), measured at 296 K and 4.1 K. See <a href="https://arxiv.org/abs/2604.00369" target="_blank" rel="noopener">arXiv:2604.00369</a>.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Publications -->
+  <section id="publications">
+    <div class="container">
+      <h2>Publications</h2>
+      <p class="section-intro">
+        For a full list, see my
+        <a href="https://scholar.google.com/citations?user=Q9ZdEf8AAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a> page.
+      </p>
+
+      <h3 class="pub-group">Journal Articles</h3>
+      <div class="pub-list">
+        <div class="pub-item">
+          <div class="pub-year">2026</div>
+          <div class="pub-content">
+            <p class="pub-title">
+              <a href="https://doi.org/10.1103/hv6r-2ptj" target="_blank" rel="noopener">
+                On-Chip Cavity Electroacoustics Using Lithium Niobate Phononic Crystal Resonators
+              </a>
+            </p>
+            <p class="pub-authors">
+              J. Ji, J. G. Thomas, Z. Xi, L. Jin, D. P. Briggs, I. I. Kravchenko,
+              <strong>A. G. Pour</strong>, L. Zhu, Y. Zhu, and L. Shao
+            </p>
+            <p class="pub-venue"><em>Physical Review Letters</em> <strong>136</strong>, 227001 (2026)</p>
+            <div class="pub-links">
+              <a href="https://doi.org/10.1103/hv6r-2ptj" target="_blank" rel="noopener">DOI</a>
+              <a href="https://arxiv.org/abs/2510.27496" target="_blank" rel="noopener">arXiv:2510.27496</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pub-item">
+          <div class="pub-year">2026</div>
+          <div class="pub-content">
+            <p class="pub-title">
+              <a href="https://doi.org/10.1103/bzxj-94fh" target="_blank" rel="noopener">Magnet-free nonreciprocal frequency conversion using sequential temporal modulation: Theory and simulations</a>
+            </p>
+            <p class="pub-authors">
+              <strong>A. G. Pour</strong>*, J. Ji*, and L. Shao*
+            </p>
+            <p class="pub-venue"><em>Physical Review A</em> <strong>114</strong>, 033501 (2026) &nbsp;·&nbsp; *Corresponding authors</p>
+            <div class="pub-links">
+              <a href="https://doi.org/10.1103/bzxj-94fh" target="_blank" rel="noopener">DOI</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="pub-group">Preprints and Manuscripts</h3>
+      <div class="pub-list">
+        <div class="pub-item">
+          <div class="pub-year">2026</div>
+          <div class="pub-content">
+            <p class="pub-title">
+              Electrically programmable acoustic-wave Chern insulator in Floquet synthetic dimensions
+            </p>
+            <p class="pub-authors">
+              <strong>A. G. Pour</strong>, J. Ji, Z. Lin, Y. Jing, and L. Shao
+            </p>
+            <p class="pub-venue">Manuscript</p>
+          </div>
+        </div>
+
+        <div class="pub-item">
+          <div class="pub-year">2026</div>
+          <div class="pub-content">
+            <p class="pub-title">
+              <a href="https://arxiv.org/abs/2604.00369" target="_blank" rel="noopener">Comparative study of room temperature and quench condensed bismuth films: morphology and electronic characteristics</a>
+            </p>
+            <p class="pub-authors">
+              Y. Kirina, P. Sharma, W. Thomas, T. Anderson, <strong>A. G. Pour</strong>, V. Soghomonian, and J. J. Heremans
+            </p>
+            <p class="pub-venue">Preprint</p>
+            <div class="pub-links">
+              <a href="https://arxiv.org/abs/2604.00369" target="_blank" rel="noopener">arXiv:2604.00369</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="pub-group">Conference Papers</h3>
+      <div class="pub-list">
+        <div class="pub-item">
+          <div class="pub-year">2026</div>
+          <div class="pub-content">
+            <p class="pub-title">
+              Sequential Time-Gated Coupling for Magnet-Free Nonreciprocal Transport
+            </p>
+            <p class="pub-authors">
+              <strong>A. G. Pour</strong>, J. Ji, and L. Shao
+            </p>
+            <p class="pub-venue"><em>CLEO: Science and Innovations</em>, JW1.111</p>
+          </div>
+        </div>
+
+        <div class="pub-item">
+          <div class="pub-year">2026</div>
+          <div class="pub-content">
+            <p class="pub-title">
+              Electrical Modulations of Integrated Phononic Crystal Resonators on Lithium Niobate
+            </p>
+            <p class="pub-authors">
+              J. Ji, J. G. Thomas, Z. Xi, L. Jin, D. P. Briggs, I. I. Kravchenko, <strong>A. G. Pour</strong>, L. Zhu, <em>et al.</em>
+            </p>
+            <p class="pub-venue"><em>CLEO: Fundamental Science</em>, FM2D.5</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CV -->
+  <section id="cv">
+    <div class="container cv-section">
+      <h2>Curriculum Vitae</h2>
+      <p>Full CV available as a <a href="cv.pdf" target="_blank" rel="noopener">PDF</a>.</p>
+
+      <div class="cv-list">
+
+        <div class="cv-group">
+          <h3>Education</h3>
+          <div class="cv-row">
+            <span class="cv-year">2022–2027</span>
+            <div>
+              Ph.D., Physics, Virginia Tech
+              <small>Advisor: Dr. Linbo Shao · Expected 2027</small>
+            </div>
+          </div>
+          <div class="cv-row">
+            <span class="cv-year">2024–2026</span>
+            <div>
+              M.Eng., Materials Science &amp; Engineering, Virginia Tech
+            </div>
+          </div>
+          <div class="cv-row">
+            <span class="cv-year">2026</span>
+            <div>M.S., Physics, Virginia Tech</div>
+          </div>
+          <div class="cv-row">
+            <span class="cv-year">2017–2021</span>
+            <div>B.Sc., Physics, Shahid Beheshti University, Tehran</div>
+          </div>
+        </div>
+
+        <div class="cv-group">
+          <h3>Appointments</h3>
+          <div class="cv-row">
+            <span class="cv-year">2022–</span>
+            <div>
+              Graduate Teaching Assistant, Virginia Tech
+              <small>Foundations of Physics · Modern Experimental Physics · Graduate Quantum Mechanics</small>
+            </div>
+          </div>
+          <div class="cv-row">
+            <span class="cv-year">2018–19</span>
+            <div>Physics Teacher, Allame-Helli High School, Tehran</div>
+          </div>
+        </div>
+
+        <div class="cv-group">
+          <h3>Honors &amp; Awards</h3>
+          <div class="cv-row">
+            <span class="cv-year">2021</span>
+            <div>Exceptional Talent Fellowship, Shahid Beheshti University</div>
+          </div>
+        </div>
+
+        <div class="cv-group">
+          <h3>Academic Service</h3>
+          <div class="cv-row">
+            <span class="cv-year"></span>
+            <div>Peer reviewer, <em>Physical Review Letters</em>, <em>Science Advances</em>, <em>Applied Physics Reviews</em>, and <em>Physical Review Applied</em></div>
+          </div>
+          <div class="cv-row">
+            <span class="cv-year"></span>
+            <div>Mock qualifying exams and doctoral milestone proctoring, Virginia Tech Physics</div>
+          </div>
+        </div>
+
+        <div class="cv-group">
+          <h3>Skills</h3>
+          <div class="cv-row">
+            <span class="cv-year">Exp.</span>
+            <div>E-beam &amp; Photolithography, PVD, CVD, SEM, Dry/Wet Etching, Transport Measurements, Cryogenic Measurements (4 K), Vector Network Analyzer, Arbitrary Waveform Generator, Oscilloscope</div>
+          </div>
+          <div class="cv-row">
+            <span class="cv-year">Comp.</span>
+            <div>Python (NumPy, Pandas, Keras, XGBoost), C++, Mathematica, MATLAB, Qiskit, LaTeX, Linux</div>
+          </div>
+          <div class="cv-row">
+            <span class="cv-year">Theory</span>
+            <div>Non-Hermitian Hamiltonians, Exceptional Point Physics, Quantum Optics, Coupled Mode Theory, Floquet Theory, Transfer Matrix Methods, Quantum Transport, Green's Function &amp; Density Matrix Formalisms</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Arya Gholam Pour · Virginia Tech · <a href="mailto:aryag@vt.edu">aryag@vt.edu</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
